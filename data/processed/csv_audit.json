@@ -1,0 +1,1352 @@
+{
+  "log_random_4_22_to_5_08_pure.csv": {
+    "rows": 1186059,
+    "bytes": 87086116,
+    "sha256": "60b80994da969cd53da4d50c37ba3dafd6fb185df804c92c8410df34845a9d2c",
+    "columns": {
+      "user_id": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0,
+        "min": 0,
+        "max": 27284
+      },
+      "video_id": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0,
+        "min": 0,
+        "max": 7582
+      },
+      "date": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0,
+        "min": 20220422,
+        "max": 20220508
+      },
+      "hourmin": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0,
+        "min": 0,
+        "max": 2300
+      },
+      "time_ms": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0,
+        "min": 1650595332831,
+        "max": 1652025128763
+      },
+      "is_click": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0,
+        "min": 0,
+        "max": 1
+      },
+      "is_like": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0,
+        "min": 0,
+        "max": 1
+      },
+      "is_follow": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0,
+        "min": 0,
+        "max": 1
+      },
+      "is_comment": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0,
+        "min": 0,
+        "max": 1
+      },
+      "is_forward": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0,
+        "min": 0,
+        "max": 1
+      },
+      "is_hate": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0,
+        "min": 0,
+        "max": 1
+      },
+      "long_view": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0,
+        "min": 0,
+        "max": 1
+      },
+      "play_time_ms": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0,
+        "min": 0,
+        "max": 1023809
+      },
+      "duration_ms": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0,
+        "min": 0,
+        "max": 1177720
+      },
+      "profile_stay_time": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0,
+        "min": 0,
+        "max": 89503
+      },
+      "comment_stay_time": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0,
+        "min": 0,
+        "max": 300000
+      },
+      "is_profile_enter": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0,
+        "min": 0,
+        "max": 1
+      },
+      "is_rand": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0,
+        "min": 1,
+        "max": 1
+      },
+      "tab": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0,
+        "min": 1,
+        "max": 14
+      }
+    },
+    "distinct_feature_keys": null,
+    "exact_duplicate_rows": 10,
+    "random_checks": {
+      "date_mismatches_asia_shanghai": 8627,
+      "hourmin_mismatches_asia_shanghai": 1166637,
+      "hour_bucket_mismatches_asia_shanghai": 200824,
+      "flag_values": {
+        "is_click": [
+          0,
+          1
+        ],
+        "is_like": [
+          0,
+          1
+        ],
+        "is_follow": [
+          0,
+          1
+        ],
+        "is_comment": [
+          0,
+          1
+        ],
+        "is_forward": [
+          0,
+          1
+        ],
+        "is_hate": [
+          0,
+          1
+        ],
+        "long_view": [
+          0,
+          1
+        ],
+        "is_profile_enter": [
+          0,
+          1
+        ],
+        "is_rand": [
+          1
+        ]
+      }
+    }
+  },
+  "log_standard_4_08_to_4_21_pure.csv": {
+    "rows": 1141112,
+    "bytes": 83961282,
+    "sha256": "5bb6eb0b3d9f47e5436cb5dc82ee1899b845ebf9750a5560b801e929e18bd41c",
+    "columns": {
+      "user_id": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "video_id": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "date": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "hourmin": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "time_ms": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "is_click": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "is_like": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "is_follow": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "is_comment": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "is_forward": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "is_hate": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "long_view": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "play_time_ms": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "duration_ms": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "profile_stay_time": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "comment_stay_time": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "is_profile_enter": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "is_rand": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "tab": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      }
+    },
+    "distinct_feature_keys": null,
+    "exact_duplicate_rows": null
+  },
+  "log_standard_4_22_to_5_08_pure.csv": {
+    "rows": 295497,
+    "bytes": 21765075,
+    "sha256": "429e3b948828942e572f2c3a5be5a25799ffe75591d22d18cf417b9b534d31fd",
+    "columns": {
+      "user_id": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "video_id": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "date": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "hourmin": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "time_ms": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "is_click": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "is_like": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "is_follow": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "is_comment": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "is_forward": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "is_hate": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "long_view": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "play_time_ms": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "duration_ms": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "profile_stay_time": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "comment_stay_time": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "is_profile_enter": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "is_rand": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "tab": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      }
+    },
+    "distinct_feature_keys": null,
+    "exact_duplicate_rows": null
+  },
+  "user_features_pure.csv": {
+    "rows": 27285,
+    "bytes": 3519028,
+    "sha256": "dc729a656301b4c6d07f713fe41d05ec9bfaab670b90e531c70037caf033c011",
+    "columns": {
+      "user_id": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "user_active_degree": {
+        "inferred_types": [
+          "object"
+        ],
+        "missing": 0,
+        "unknown_literal": 6,
+        "minus_one": 0
+      },
+      "is_lowactive_period": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "is_live_streamer": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "is_video_author": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "follow_user_num": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "follow_user_num_range": {
+        "inferred_types": [
+          "object"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "fans_user_num": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "fans_user_num_range": {
+        "inferred_types": [
+          "object"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "friend_user_num": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "friend_user_num_range": {
+        "inferred_types": [
+          "object"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "register_days": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "register_days_range": {
+        "inferred_types": [
+          "object"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "onehot_feat0": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "onehot_feat1": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "onehot_feat2": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "onehot_feat3": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "onehot_feat4": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 874,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "onehot_feat5": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "onehot_feat6": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "onehot_feat7": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "onehot_feat8": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "onehot_feat9": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "onehot_feat10": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "onehot_feat11": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "onehot_feat12": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 714,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "onehot_feat13": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 714,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "onehot_feat14": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 714,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "onehot_feat15": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 714,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "onehot_feat16": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 714,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "onehot_feat17": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 714,
+        "unknown_literal": 0,
+        "minus_one": 0
+      }
+    },
+    "distinct_feature_keys": 27285,
+    "exact_duplicate_rows": null
+  },
+  "video_features_basic_pure.csv": {
+    "rows": 7583,
+    "bytes": 626669,
+    "sha256": "a6f7ee02684c5777422306cdc416e170302288aa89aca9dfea995edbd625bcc2",
+    "columns": {
+      "video_id": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "author_id": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "video_type": {
+        "inferred_types": [
+          "object"
+        ],
+        "missing": 0,
+        "unknown_literal": 1,
+        "minus_one": 0
+      },
+      "upload_dt": {
+        "inferred_types": [
+          "object"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "upload_type": {
+        "inferred_types": [
+          "object"
+        ],
+        "missing": 0,
+        "unknown_literal": 80,
+        "minus_one": 0
+      },
+      "visible_status": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "video_duration": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 239,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "server_width": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "server_height": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "music_id": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "music_type": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 203,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "tag": {
+        "inferred_types": [
+          "object"
+        ],
+        "missing": 96,
+        "unknown_literal": 0,
+        "minus_one": 0
+      }
+    },
+    "distinct_feature_keys": 7583,
+    "exact_duplicate_rows": null
+  },
+  "video_features_statistic_pure.csv": {
+    "rows": 7583,
+    "bytes": 6559217,
+    "sha256": "d5c9e237ef2c6c1fc0e7f27e952f215d6626ecd934b01a6c53ecfcc72540f6b6",
+    "columns": {
+      "video_id": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "counts": {
+        "inferred_types": [
+          "int64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "show_cnt": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "show_user_num": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "play_cnt": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "play_user_num": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "play_duration": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "complete_play_cnt": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "complete_play_user_num": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "valid_play_cnt": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "valid_play_user_num": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "long_time_play_cnt": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "long_time_play_user_num": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "short_time_play_cnt": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "short_time_play_user_num": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "play_progress": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "comment_stay_duration": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "like_cnt": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "like_user_num": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "click_like_cnt": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "double_click_cnt": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "cancel_like_cnt": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "cancel_like_user_num": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "comment_cnt": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "comment_user_num": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "direct_comment_cnt": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "reply_comment_cnt": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "delete_comment_cnt": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "delete_comment_user_num": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "comment_like_cnt": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "comment_like_user_num": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "follow_cnt": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "follow_user_num": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "cancel_follow_cnt": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "cancel_follow_user_num": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "share_cnt": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "share_user_num": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "download_cnt": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "download_user_num": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "report_cnt": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "report_user_num": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "reduce_similar_cnt": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "reduce_similar_user_num": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "collect_cnt": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "collect_user_num": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "cancel_collect_cnt": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "cancel_collect_user_num": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "direct_comment_user_num": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "reply_comment_user_num": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "share_all_cnt": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "share_all_user_num": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      },
+      "outsite_share_all_cnt": {
+        "inferred_types": [
+          "float64"
+        ],
+        "missing": 0,
+        "unknown_literal": 0,
+        "minus_one": 0
+      }
+    },
+    "distinct_feature_keys": 7583,
+    "exact_duplicate_rows": null
+  }
+}
